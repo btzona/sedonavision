@@ -61,7 +61,7 @@
   }
 
   if (dialog && slides.length) {
-    document.querySelectorAll("[data-open]").forEach(function (btn) {
+    document.querySelectorAll("[data-slide] button, [data-open]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const slide = btn.closest("[data-slide]");
         const index = slide

@@ -453,6 +453,15 @@ p:last-child {
   transform: scale(1.025);
 }
 
+.gallery-heading {
+  grid-column: 1 / -1;
+  margin: 2.75rem 0 0;
+}
+
+.gallery-heading:first-child {
+  margin-top: 0;
+}
+
 .shot figcaption {
   margin-top: 0.85rem;
   max-width: 38rem;
