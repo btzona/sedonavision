@@ -1,6 +1,6 @@
 # Cross Creek Circle
 
-Broell's vision board: Bryan and Joell's dream of a home base in Sedona, inspired by [350 Cross Creek Circle](https://www.bestsedonahomesearch.com/property/7105054/), a 2008 contemporary by Eric Brandt in Cross Creek Ranch.
+A vision board for Bryan and Joell, inspired by [350 Cross Creek Circle](https://www.bestsedonahomesearch.com/property/7105054/), a 2008 contemporary by Eric Brandt in Cross Creek Ranch.
 
 The page is personal, not a sales site. Facts and photographs come from that listing (MLS 7105054). The live site is [btzona.github.io/sedonavision](https://btzona.github.io/sedonavision/).
 
